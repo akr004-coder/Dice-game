@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    font-size: clamp(14px, 1.2vw, 18px);
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: #060e0b;
+    color: #ffffff;
+  }
+}
